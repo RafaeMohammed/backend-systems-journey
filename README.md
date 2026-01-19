@@ -5,8 +5,8 @@ This repository tracks my daily progress toward becoming a backend/systems softw
 
 Focus areas:
 Backend development
-Systems programming
-Linux & operating systems
-Databases & networking
+;Systems programming
+;Linux & operating systems
+;Databases & networking
 
 I’m focusing on consistency and real understanding rather than rushing.
